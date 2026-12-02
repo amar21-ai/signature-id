@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Opening animation: the mint seal pops in, the signature draws itself, then the underline. -->
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <vector android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+            <!-- the splash shows a circle of 2/3 of the icon: keep everything inside radius 36 -->
+            <group android:pivotX="54" android:pivotY="54" android:scaleX="0.66" android:scaleY="0.66">
+                <group android:name="seal" android:pivotX="54" android:pivotY="54" android:scaleX="0.6" android:scaleY="0.6" android:rotation="-30">
+                    <path android:fillColor="#9FF2E2" android:pathData="M103.40,54.00 L103.20,55.72 L102.63,57.40 L101.74,59.02 L100.59,60.55 L99.30,61.99 L97.97,63.35 L96.69,64.64 L95.57,65.92 L94.67,67.22 L94.03,68.57 L93.65,70.02 L93.51,71.59 L93.55,73.29 L93.69,75.10 L93.84,77.00 L93.90,78.93 L93.79,80.84 L93.44,82.65 L92.80,84.31 L91.84,85.75 L90.59,86.94 L89.07,87.87 L87.34,88.53 L85.48,88.97 L83.57,89.24 L81.67,89.42 L79.86,89.60 L78.18,89.86 L76.66,90.27 L75.30,90.89 L74.08,91.76 L72.96,92.87 L71.90,94.20 L70.84,95.68 L69.73,97.23 L68.54,98.75 L67.23,100.14 L65.79,101.30 L64.24,102.16 L62.58,102.65 L60.85,102.75 L59.10,102.48 L57.35,101.88 L55.64,101.02 L54.00,100.00 L52.43,98.92 L50.93,97.89 L49.48,97.01 L48.05,96.35 L46.60,95.95 L45.11,95.83 L43.54,95.96 L41.87,96.30 L40.11,96.75 L38.27,97.23 L36.37,97.62 L34.48,97.85 L32.63,97.82 L30.89,97.47 L29.30,96.78 L27.91,95.75 L26.74,94.42 L25.79,92.83 L25.03,91.08 L24.43,89.24 L23.92,87.40 L23.43,85.65 L22.89,84.04 L22.22,82.62 L21.37,81.38 L20.30,80.33 L19.01,79.42 L17.52,78.61 L15.88,77.82 L14.16,77.00 L12.46,76.09 L10.86,75.04 L9.46,73.83 L8.35,72.44 L7.58,70.90 L7.18,69.21 L7.14,67.44 L7.43,65.61 L7.98,63.78 L8.70,61.99 L9.49,60.26 L10.24,58.60 L10.86,57.02 L11.26,55.49 L11.40,54.00 L11.26,52.51 L10.86,50.98 L10.24,49.40 L9.49,47.74 L8.70,46.01 L7.98,44.22 L7.43,42.39 L7.14,40.56 L7.18,38.79 L7.58,37.10 L8.35,35.56 L9.46,34.17 L10.86,32.96 L12.46,31.91 L14.16,31.00 L15.88,30.18 L17.52,29.39 L19.01,28.58 L20.30,27.67 L21.37,26.62 L22.22,25.38 L22.89,23.96 L23.43,22.35 L23.92,20.60 L24.43,18.76 L25.03,16.92 L25.79,15.17 L26.74,13.58 L27.91,12.25 L29.30,11.22 L30.89,10.53 L32.63,10.18 L34.48,10.15 L36.37,10.38 L38.27,10.77 L40.11,11.25 L41.87,11.70 L43.54,12.04 L45.11,12.17 L46.60,12.05 L48.05,11.65 L49.48,10.99 L50.93,10.11 L52.43,9.08 L54.00,8.00 L55.64,6.98 L57.35,6.12 L59.10,5.52 L60.85,5.25 L62.58,5.35 L64.24,5.84 L65.79,6.70 L67.23,7.86 L68.54,9.25 L69.73,10.77 L70.84,12.32 L71.90,13.80 L72.96,15.13 L74.08,16.24 L75.30,17.11 L76.66,17.73 L78.18,18.14 L79.86,18.40 L81.67,18.58 L83.57,18.76 L85.48,19.03 L87.34,19.47 L89.07,20.13 L90.59,21.06 L91.84,22.25 L92.80,23.69 L93.44,25.35 L93.79,27.16 L93.90,29.07 L93.84,31.00 L93.69,32.90 L93.55,34.71 L93.51,36.41 L93.65,37.98 L94.03,39.43 L94.67,40.78 L95.57,42.08 L96.69,43.36 L97.97,44.65 L99.30,46.01 L100.59,47.45 L101.74,48.98 L102.63,50.60 L103.20,52.28 Z" />
+                </group>
+                <path android:name="sig" android:pathData="M31,62 C35,45 43,36 46,43 C49,50 41,63 46,64 C51,65 54,47 58,47 C62,47 58,60 63,60 C68,60 71,50 77,48" android:strokeColor="#00201C" android:strokeWidth="6"
+                    android:strokeLineCap="round" android:strokeLineJoin="round" android:trimPathEnd="0" />
+                <path android:name="base" android:pathData="M33,72 L75,72" android:strokeColor="#006B5F" android:strokeWidth="4"
+                    android:strokeLineCap="round" android:trimPathEnd="0" />
+            </group>
+        </vector>
+    </aapt:attr>
+    <target android:name="seal">
+        <aapt:attr name="android:animation">
+            <set android:ordering="together">
+                <objectAnimator android:propertyName="scaleX" android:valueFrom="0.6" android:valueTo="1" android:duration="420" android:interpolator="@android:interpolator/overshoot" />
+                <objectAnimator android:propertyName="scaleY" android:valueFrom="0.6" android:valueTo="1" android:duration="420" android:interpolator="@android:interpolator/overshoot" />
+                <objectAnimator android:propertyName="rotation" android:valueFrom="-30" android:valueTo="0" android:duration="420" android:interpolator="@android:interpolator/fast_out_slow_in" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="sig">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="trimPathEnd" android:valueFrom="0" android:valueTo="1" android:startOffset="280" android:duration="620" android:interpolator="@android:interpolator/fast_out_slow_in" />
+        </aapt:attr>
+    </target>
+    <target android:name="base">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="trimPathEnd" android:valueFrom="0" android:valueTo="1" android:startOffset="880" android:duration="220" android:interpolator="@android:interpolator/fast_out_slow_in" />
+        </aapt:attr>
+    </target>
+</animated-vector>

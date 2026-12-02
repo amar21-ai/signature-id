@@ -1,0 +1,17 @@
+<resources>
+    <style name="Theme.SignatureID" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/app_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <!-- opening screen: animated logo on the app background -->
+    <style name="Theme.SignatureID.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/app_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_animated</item>
+        <item name="windowSplashScreenAnimationDuration">1100</item>
+        <item name="postSplashScreenTheme">@style/Theme.SignatureID</item>
+    </style>
+    <color name="app_background">#F4FAF8</color>
+</resources>

@@ -1,0 +1,24 @@
+{
+  "model_file": "sig_embedder_int8.onnx",
+  "model_version": "1.1",
+  "input_h": 160,
+  "input_w": 320,
+  "emb_dim": 256,
+  "score": "proto",
+  "threshold": 0.7339349985122681,
+  "threshold_strict": 0.8849829435348511,
+  "calib_a": 12.925603866577148,
+  "calib_b": -9.589127540588379,
+  "enroll_aug_views": 0,
+  "enroll_min_ref_sim": 0.5008837580680847,
+  "preprocess": {
+    "MAX_SIDE": 1024,
+    "BG_KERNEL": 31,
+    "OTSU_MAX": 220,
+    "MIN_AREA_FRAC": 1e-05,
+    "MAIN_FRAC": 0.02,
+    "NEAR_FRAC": 0.1,
+    "INK_PERCENTILE": 0.9,
+    "CROP_MARGIN": 4
+  }
+}

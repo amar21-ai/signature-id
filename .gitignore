@@ -1,0 +1,32 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Data, checkpoints and local work (datasets are research-use only, phone test photos are private)
+data/
+models/
+tmp/
+release/
+design/
+portfolio/
+*.zip
+STATUS.md
+report/report.html
+report/img/
+
+# Android
+android/.gradle/
+android/.kotlin/
+android/.idea/
+android/app/build/
+android/build/
+android/local.properties
+*.jks
+*.keystore
+*.apk
+
+# Bundled test images made from the datasets (regenerate with ml/scripts/make_selftest.py and parity.py)
+android/app/src/main/assets/parity/
+android/app/src/main/assets/selftest/
+report/
