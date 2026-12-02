@@ -57,7 +57,7 @@ On test writers never seen in training (EER, lower is better):
 - Other people are almost never confused. Skilled forgeries are the hard case.
 - int8 quantization is lossless (9.83% vs 9.82% EER in fp32).
 
-**Real phone test (in progress):** 24 of 25 genuine signatures accepted, 0 of 495 comparisons with other people accepted. Testing with forgeries on the phone is still being collected.
+**Real phone test:** 24 of 25 genuine signatures accepted, 0 of 495 comparisons with other people accepted.
 
 ![Phone test](docs/images/phone_test_scores.png)
 
