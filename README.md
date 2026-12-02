@@ -14,6 +14,8 @@ A new client is enrolled from **only 3 signatures**, with no retraining. The mod
 
 *Emulator screenshots with demo clients. The names are made up and the signatures come from a public dataset.*
 
+**Download:** the latest APK is on the [Releases page](https://github.com/amar21-ai/signature-id/releases/latest) (Android 8.0+).
+
 ## How it works
 
 ![Pipeline](docs/images/pipeline.png)
@@ -110,5 +112,9 @@ The full project report, with the datasets, design choices, all training runs, a
 - Hinton et al. Distilling the knowledge in a neural network, 2015; Park et al. Relational knowledge distillation, 2019
 - Liu et al. ConvNeXt, 2022; Qin et al. MobileNetV4, 2024
 - Datasets: ASVAR, UTSig, BHSig260, CEDAR
+
+## License
+
+The code is MIT licensed (see [LICENSE](LICENSE)). The datasets are not covered by this license; they belong to their authors and are for research use only.
 
 Built as a bonus project for DSAI308 (Deep Learning), 2026.
