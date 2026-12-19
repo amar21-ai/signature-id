@@ -4,14 +4,14 @@ __pycache__/
 *.pyc
 
 # Data, checkpoints and local work (datasets are research-use only, phone test photos are private)
-data/
-models/
-tmp/
-release/
-design/
-portfolio/
+/data/
+/models/
+/tmp/
+/release/
+/design/
+/portfolio/
 *.zip
-STATUS.md
+/STATUS.md
 report/report.html
 report/img/
 
@@ -29,4 +29,4 @@ android/local.properties
 # Bundled test images made from the datasets (regenerate with ml/scripts/make_selftest.py and parity.py)
 android/app/src/main/assets/parity/
 android/app/src/main/assets/selftest/
-report/
+/report/
